@@ -4,4 +4,8 @@ compatibility_date = "2025-09-13"
 keep_vars = true
 compatibility_flags = ["nodejs_compat"]
 
+[[routes]]
+pattern = "danmu.kobari.de5.net"
+custom_domain = true
+
 [previews]
