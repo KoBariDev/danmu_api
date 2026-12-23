@@ -1,6 +1,6 @@
 <div align="center">
 
-> **KoBari fork 说明**：本仓库为 kobaridev 的 fork，部署在 Cloudflare Workers（danmu.kobari.de5.net），Workers Builds 连 main 自动部署。相对上游的改动：wrangler.toml 绑定自定义域名、OTHER_SERVER 默认改为空（不指向第三方弹幕服务器）、关闭每日自动同步上游（改手动）、部署按钮指向本 fork。TOKEN/ADMIN_TOKEN 以 Worker Secret 配置，不在仓库中。上游项目：huangxd-/danmu_api。
+> **KoBari fork 说明**：本仓库为 kobaridev 的 fork，部署在 Vercel（函数区域新加坡 sin1，vercel.json 已配置 regions 与 maxDuration），连 GitHub main 自动部署，自定义域名 danmu.kobari.de5.net。相对上游的改动：OTHER_SERVER 默认改为空（不指向第三方弹幕服务器）、关闭每日自动同步上游（改手动）、部署按钮指向本 fork、dan-any 依赖钉死 3.4.2（3.5+ 移除了 ad-offset 会导致打包失败）。TOKEN/ADMIN_TOKEN 以 Vercel 环境变量（sensitive）配置，不在仓库中。上游项目：huangxd-/danmu_api。
 
   <img src="https://i.mji.rip/2025/09/27/eedc7b701c0fa5c1f7c175b22f441ad9.jpeg" alt="Clash" width="128" style="border-radius: 16px;" />
 </div>

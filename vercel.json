@@ -23,5 +23,13 @@
       "src": "/(.*)",
       "dest": "/danmu_api/worker.js"
     }
-  ]
+  ],
+  "regions": [
+    "sin1"
+  ],
+  "functions": {
+    "danmu_api/worker.js": {
+      "maxDuration": 60
+    }
+  }
 }
